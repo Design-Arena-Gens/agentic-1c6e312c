@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html, body, #__next {
+  height: 100%;
+}
+
+/* Smooth fade for images */
+img { 
+  @apply transition-opacity duration-300;
+}
+
+/**********************
+  Custom utility layers
+**********************/
+@layer utilities {
+  .glass {
+    @apply bg-white/5 backdrop-blur border border-white/10;
+  }
+}
